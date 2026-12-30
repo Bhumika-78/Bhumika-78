@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 226" width="860" height="226" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Contribution Activity Graph for Bhumika-78">
+  <defs>
+    <style>
+      .c-head { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; }
+      .c-stat { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 13px; font-weight: 700; }
+      .c-axis { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 11px; font-weight: 600; }
+    </style>
+    <linearGradient id="softArea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.35" />
+      <stop offset="65%" stop-color="#FDE2EC" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#FDE2EC" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0EA5E9" />
+      <stop offset="50%" stop-color="#FF4D79" />
+      <stop offset="100%" stop-color="#FBBF24" />
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="860" height="226" rx="28" fill="#E0F4FF" fill-opacity="0.58" />
+
+  <text x="34" y="36" class="c-head" fill="#172554">Contribution Curve</text>
+  <text x="826" y="36" text-anchor="end" class="c-stat" fill="#FF4D79">330 total · 2d streak · 9d best</text>
+
+  <line x1="56" y1="186.0" x2="824" y2="186.0" stroke="#172554" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="none" />
+  <text x="44" y="190.0" text-anchor="end" class="c-axis" fill="#475569">0</text>
+  <line x1="56" y1="155.5" x2="824" y2="155.5" stroke="#172554" stroke-opacity="0.09" stroke-width="1" stroke-dasharray="4 5" />
+  <text x="44" y="159.5" text-anchor="end" class="c-axis" fill="#475569">13</text>
+  <line x1="56" y1="125.0" x2="824" y2="125.0" stroke="#172554" stroke-opacity="0.09" stroke-width="1" stroke-dasharray="4 5" />
+  <text x="44" y="129.0" text-anchor="end" class="c-axis" fill="#475569">25</text>
+  <line x1="56" y1="94.5" x2="824" y2="94.5" stroke="#172554" stroke-opacity="0.09" stroke-width="1" stroke-dasharray="4 5" />
+  <text x="44" y="98.5" text-anchor="end" class="c-axis" fill="#475569">38</text>
+  <line x1="56" y1="64.0" x2="824" y2="64.0" stroke="#172554" stroke-opacity="0.09" stroke-width="1" stroke-dasharray="4 5" />
+  <text x="44" y="68.0" text-anchor="end" class="c-axis" fill="#475569">50</text>
+
+  <path d="M 56.0 142.1 L 125.8 117.7 L 195.6 134.8 L 265.5 100.6 L 335.3 115.2 L 405.1 78.6 L 474.9 95.7 L 544.7 66.4 L 614.5 107.9 L 684.4 86.0 L 754.2 122.6 L 824.0 76.2 L 824 186 L 56 186 Z" fill="url(#softArea)" />
+  <path d="M 56.0 142.1 L 125.8 117.7 L 195.6 134.8 L 265.5 100.6 L 335.3 115.2 L 405.1 78.6 L 474.9 95.7 L 544.7 66.4 L 614.5 107.9 L 684.4 86.0 L 754.2 122.6 L 824.0 76.2" fill="none" stroke="url(#lineGrad)" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" />
+
+  <circle cx="56.0" cy="142.1" r="4.8" fill="#FF4D79" stroke="#FFFFFF" stroke-width="2" />
+  <text x="56.0" y="208" text-anchor="middle" class="c-axis" fill="#475569">Jan</text>
+  <circle cx="125.8" cy="117.7" r="4.8" fill="#0EA5E9" stroke="#FFFFFF" stroke-width="2" />
+  <text x="125.8" y="208" text-anchor="middle" class="c-axis" fill="#475569">Feb</text>
+  <circle cx="195.6" cy="134.8" r="4.8" fill="#FF4D79" stroke="#FFFFFF" stroke-width="2" />
+  <text x="195.6" y="208" text-anchor="middle" class="c-axis" fill="#475569">Mar</text>
+  <circle cx="265.5" cy="100.6" r="4.8" fill="#0EA5E9" stroke="#FFFFFF" stroke-width="2" />
+  <text x="265.5" y="208" text-anchor="middle" class="c-axis" fill="#475569">Apr</text>
+  <circle cx="335.3" cy="115.2" r="4.8" fill="#FF4D79" stroke="#FFFFFF" stroke-width="2" />
+  <text x="335.3" y="208" text-anchor="middle" class="c-axis" fill="#475569">May</text>
+  <circle cx="405.1" cy="78.6" r="4.8" fill="#0EA5E9" stroke="#FFFFFF" stroke-width="2" />
+  <text x="405.1" y="208" text-anchor="middle" class="c-axis" fill="#475569">Jun</text>
+  <circle cx="474.9" cy="95.7" r="4.8" fill="#FF4D79" stroke="#FFFFFF" stroke-width="2" />
+  <text x="474.9" y="208" text-anchor="middle" class="c-axis" fill="#475569">Jul</text>
+  <circle cx="544.7" cy="66.4" r="4.8" fill="#0EA5E9" stroke="#FFFFFF" stroke-width="2" />
+  <text x="544.7" y="208" text-anchor="middle" class="c-axis" fill="#475569">Aug</text>
+  <circle cx="614.5" cy="107.9" r="4.8" fill="#FF4D79" stroke="#FFFFFF" stroke-width="2" />
+  <text x="614.5" y="208" text-anchor="middle" class="c-axis" fill="#475569">Sep</text>
+  <circle cx="684.4" cy="86.0" r="4.8" fill="#0EA5E9" stroke="#FFFFFF" stroke-width="2" />
+  <text x="684.4" y="208" text-anchor="middle" class="c-axis" fill="#475569">Oct</text>
+  <circle cx="754.2" cy="122.6" r="4.8" fill="#FF4D79" stroke="#FFFFFF" stroke-width="2" />
+  <text x="754.2" y="208" text-anchor="middle" class="c-axis" fill="#475569">Nov</text>
+  <circle cx="824.0" cy="76.2" r="4.8" fill="#0EA5E9" stroke="#FFFFFF" stroke-width="2" />
+  <text x="824.0" y="208" text-anchor="middle" class="c-axis" fill="#475569">Dec</text>
+</svg>
