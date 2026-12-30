@@ -41,7 +41,7 @@
     <img src="./assets/bouquet.svg" width="180" alt="Blooming flower bouquet" />
   </a>
   <br/>
-  <p><b>For you — open for a bloom</b></p>
+  <p><b>Flowers for you..</b></p>
   <a href="https://ascii-flowers-nu.vercel.app/">
     <img src="https://img.shields.io/badge/Open_for_a_bloom-FF4D79?style=for-the-badge&logoColor=FFFFFF" alt="Open for a bloom" />
   </a>
