@@ -14,6 +14,9 @@
   <h3>Exploring & Developing</h3>
   <p>Sending a soft little wave your way.</p>
   <p>
+    <img src="./assets/good-vibes.svg" width="390" alt="Hydrate, stretch your shoulders, keep blooming." />
+  </p>
+  <p>
     <a href="https://linkedin.com/in/bhumika78">
       <img src="https://img.shields.io/badge/LinkedIn-E0F4FF?style=for-the-badge&logo=linkedin&logoColor=0EA5E9" alt="LinkedIn" />
     </a>
