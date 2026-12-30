@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 424 42" width="424" height="42" role="img" aria-label="Hydrate, stretch your shoulders, keep blooming.">
+  <defs>
+    <style>
+      .gv-item { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 13.5px; font-weight: 600; }
+      .gv-0 { opacity: 1; animation: gv0 20s ease-in-out infinite; }
+      .gv-1 { opacity: 0; animation: gv1 20s ease-in-out infinite; }
+      .gv-2 { opacity: 0; animation: gv2 20s ease-in-out infinite; }
+      .gv-3 { opacity: 0; animation: gv3 20s ease-in-out infinite; }
+      .gv-4 { opacity: 0; animation: gv4 20s ease-in-out infinite; }
+      @keyframes gv0 { 0%, 16.0% { opacity: 1; } 19.5%, 97% { opacity: 0; } 100% { opacity: 1; } }
+      @keyframes gv1 { 0%, 19.0% { opacity: 0; } 21.5%, 36.0% { opacity: 1; } 39.5%, 100% { opacity: 0; } }
+      @keyframes gv2 { 0%, 39.0% { opacity: 0; } 41.5%, 56.0% { opacity: 1; } 59.5%, 100% { opacity: 0; } }
+      @keyframes gv3 { 0%, 59.0% { opacity: 0; } 61.5%, 76.0% { opacity: 1; } 79.5%, 100% { opacity: 0; } }
+      @keyframes gv4 { 0%, 79.0% { opacity: 0; } 81.5%, 96.0% { opacity: 1; } 99.5%, 100% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="424" height="42" rx="21" fill="#FEF3C7" />
+
+  <!-- Crisp Lucide-style sparkle icon -->
+  <g transform="translate(18, 12)" fill="none" stroke="#FF4D79" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9 1.5L10.7 6.8L16 8.5L10.7 10.2L9 15.5L7.3 10.2L2 8.5L7.3 6.8L9 1.5Z" />
+    <path d="M16.5 1.5V4.5M15 3H18" stroke-width="1.6" />
+    <circle cx="3.2" cy="15.2" r="1.1" />
+  </g>
+
+  <text x="46" y="25.5" class="gv-item gv-0" fill="#172554">Tiny steps still stack into tall towers.</text>
+  <text x="46" y="25.5" class="gv-item gv-1" fill="#172554">May your code compile on the very first try.</text>
+  <text x="46" y="25.5" class="gv-item gv-2" fill="#172554">Hydrate, stretch your shoulders, keep blooming.</text>
+  <text x="46" y="25.5" class="gv-item gv-3" fill="#172554">Sending extra luck and soft sunny skies today.</text>
+  <text x="46" y="25.5" class="gv-item gv-4" fill="#172554">Your next idea might be your favorite one yet.</text>
+</svg>
